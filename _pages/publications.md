@@ -29,7 +29,7 @@ author_profile: true
 
 **Peer-Reviewed Publications** 
 
- - Zhang, F., Fan, C., and Li, D. (2026). Measuring Forecast Accuracy for Expectile Regression with Possible Model Misspecification. <i>Journal of Nonparametric Statistics</i>, accepted.
+ - Zhang, F., Fan, C., and Li, D. (2026). Measuring Forecast Accuracy for Expectile Regression with Possible Model Misspecification. <i>Journal of Nonparametric Statistics</i>, to appear. [\[Journal link\]](https://doi.org/10.1080/10485252.2026.2775296)
    
  - Yue, L., Li, D., Cai, X., and Li, G. (2026). Quantile adaptive feature screening for ultra-high dimensional longitudinal heterogeneous data. Computational Statistics, 41, 109. [\[PDF\]](https://urldefense.com/v3/__https://rdcu.be/fvHNL__;!!GF3VTAzAMGBM8A!yDdUUi7RL1I9N5uh5aFoYfyGLXLl_vtV62RU8j0IeuhOKGDmao9-QNkN2mvOJaKpQ2uWgGwJEhFMOLJRTFRSKOI$)[\[Journal link\]](https://link.springer.com/article/10.1007/s00180-026-01789-5)
  
